@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หน้าหลัก - Edukids Planet</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- ✅ โค้ดที่ถูกต้อง -->
+<nav class="navbar">
+  <div class="container">
+    <div class="nav-wrapper">
+      <a href="index.html" class="logo">
+        <img src="jpg/logo.png" alt="Logo Edukids" class="logo-img">
+        <!-- ถ้าต้องการเพิ่มข้อความใต้โลโก้ -->
+        <!-- <span class="logo-text">Edukids Planet</span> -->
+      </a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="active">หน้าหลัก</a></li>
+                    <!--<li><a href="courses.html">หลักสูตร</a></li>-->
+                    <li class="dropdown">
+                        <a href="courses.html" class="dropdown-toggle">หลักสูตร ▾</a>
+                        <ul class="dropdown-menu">
+                        <li><a href="courses.html#computing-section">วิทยาการคำนวณ</a></li>
+                        <li><a href="courses.html#stem-section">สะเต็ม (STEM)</a></li>
+                    </ul>
+                    </li>
+
+                    <li><a href="projects.html">โครงการ</a></li>
+                    <li><a href="news.html">บทความ</a></li>
+                    <li><a href="about.html">เกี่ยวกับ</a></li>                    
+                    <li><a href="contact.html">ติดต่อเรา</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- Hero Section (Auto Slideshow) -->
+<section class="hero-slider">
+  <div class="slides">
+    <div class="slide active" style="background-image: url('jpg/home1.png');">
+      <div class="overlay"></div>
+      <div class="slide-content">
+        <h1>ก้าวล้ำการเรียนรู้ สู่อนาคตดิจิทัล</h1>
+        <p>พัฒนาเด็กยุคใหม่ด้วย Coding, Robotics, และ AI</p>
+        <a href="courses.html" class="btn btn-primary">เรียนรู้หลักสูตร</a>
+      </div>
+    </div>
+
+    <div class="slide active" style="background-image: url('jpg/home2.png');">
+      <div class="overlay"></div>
+      <div class="slide-content">
+        <h1>หลักสูตรสะเต็ม (STEM) ที่ทันสมัย</h1>
+        <p>บูรณาการ วิทยาศาสตร์ เทคโนโลยี วิศวกรรม และคณิตศาสตร์</p>
+        <a href="about.html" class="btn btn-secondary">เรียนรู้เพิ่มเติม</a>
+      </div>
+    </div>
+
+    <div class="slide active" style="background-image: url('jpg/home3.png');">
+      <div class="overlay"></div>
+      <div class="slide-content">
+        <h1> โครงการพิเศษและกิจกรรมการแข่งขัน </h1>
+        <p>สร้างแรงบันดาลใจให้เด็ก ๆ ผ่านการลงมือทำจริง</p>
+        <a href="projects.html" class="btn btn-primary">ดูโครงการ</a>
+      </div>
+    </div>
+  </div>
+  <div class="slider-controls">
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+  </div>
+  <div class="slider-dots"></div>
+</section>
+ <div class="section-header">
+                <h2 class="section-title">รูปแบบการสอน</h2>
+                <p class="section-subtitle">เลือกรูปแบบที่เหมาะสมกับสิ่งที่คุณต้องการเรียนรู้</p>
+            </div>
+            <section class="features">
+            <div class="container">
+                <div class="features-grid">
+
+                <!-- 🔹 วิทยาการคำนวณ -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                    <img src="assets/images/Code.png" alt="วิทยาการคำนวณ">
+                    </div>
+                    <h3>วิทยาการคำนวณ</h3>
+                    <p>เรียนรู้การเขียนโปรแกรม, อัลกอริทึม, และการคิดเชิงคำนวณ</p>
+                    <ul class="feature-list">
+                    <li>การสอนในเวลาเรียน (In-Class)</li>
+                    <li>การสอนพิเศษหลังเลิกเรียน (After-School)</li>
+                    </ul>
+                    <a href="courses.html#computing-section" class="feature-link">ดูหลักสูตร →</a>
+                </div>
+
+                <!-- 🔹 สะเต็ม (STEM) -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                    <img src="assets/images/Stem.png" alt="สะเต็มศึกษา (STEM)">
+                    </div>
+                    <h3>สะเต็ม (STEM)</h3>
+                    <p>บูรณาการวิทยาศาสตร์ เทคโนโลยี วิศวกรรม และคณิตศาสตร์</p>
+                    <ul class="feature-list">
+                    <li>การสอนในเวลาเรียน (In-Class)</li>
+                    <li>การสอนพิเศษหลังเลิกเรียน (After-School)</li>
+                    </ul>
+                    <a href="courses.html#stem-section" class="feature-link">ดูหลักสูตร →</a>
+                </div>
+
+                </div>
+            </div>
+            </section>
+
+    <!-- Quick Info Section -->
+    <section class="quick-info">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="info-icon">🎓</div>
+                    <h3>หลักสูตรครบวงจร</h3>
+                    <p>จากอนุบาลถึงมัธยมปลาย</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">👨‍🏫</div>
+                    <h3>ครูผู้เชี่ยวชาญ</h3>
+                    <p>ทีมงานมืออาชีพด้าน STEM</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🏆</div>
+                    <h3>รางวัลมากมาย</h3>
+                    <p>นักเรียนคว้ารางวัลระดับชาติ</p>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">🤝</div>
+                    <h3>ความร่วมมือ</h3>
+                    <p>เครือข่ายโรงเรียนทั่วประเทศ</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>พร้อมเริ่มต้นการเรียนรู้แล้วหรือยัง?</h2>
+                <p>ติดต่อเราวันนี้เพื่อปรึกษาหลักสูตรที่เหมาะกับลูกน้อยของคุณ</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary btn-large">ติดต่อเรา</a>
+                    <a href="about.html" class="btn btn-secondary btn-large">เรียนรู้เพิ่มเติม</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Edukids Planet</h3>
+                    <p>โรงเรียนคอมพิวเตอร์อัจฉริยะภาพ กรุงเทพ</p>
+                    <p class="footer-slogan">"ก้าวล้ำการเรียนรู้ สู่อนาคตดิจิทัล"</p>
+                </div>
+                <div class="footer-section">
+                    <h3>เมนู</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">หน้าหลัก</a></li>
+                        <li><a href="about.html">เกี่ยวกับ</a></li>
+                        <li><a href="courses.html">หลักสูตร</a></li>
+                        <li><a href="projects.html">โครงการ</a></li>
+                        <li><a href="news.html">บทความ</a></li>
+                        <li><a href="contact.html">ติดต่อเรา</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>ติดต่อ</h3>
+                    <ul class="footer-links">
+                        <li>โทร: 02 331 2729</li>
+                        <li>อีเมล: smartictschool.net@gmail.com</li>
+                        <li>สุขุมวิท 77, สวนหลวง, กรุงเทพฯ</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Edukids Planet. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,863 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หลักสูตร - Edukids Planet</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar">
+  <div class="container">
+    <div class="nav-wrapper">
+      <a href="index.html" class="logo">
+        <img src="jpg/logo.png" alt="Logo Edukids" class="logo-img">
+        <!-- ถ้าต้องการเพิ่มข้อความใต้โลโก้ -->
+        <!-- <span class="logo-text">Edukids Planet</span> -->
+      </a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">หน้าหลัก</a></li>
+                    <li class="dropdown">
+                        <a href="courses.html" class="dropdown-toggle">หลักสูตร ▾</a>
+                        <ul class="dropdown-menu">
+                        <li><a href="#computing-section">วิทยาการคำนวณ</a></li>
+                        <li><a href="#stem-section">สะเต็ม (STEM)</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="projects.html">โครงการ</a></li>
+                    <li><a href="news.html">บทความ</a></li>
+                    <li><a href="about.html">เกี่ยวกับ</a></li>
+                    <li><a href="contact.html">ติดต่อเรา</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>หลักสูตรของเรา</h1>
+            <p>หลักสูตร Turnkey ครบวงจร พร้อมใช้งานทันที</p>
+        </div>
+    </section>
+
+    <!-- Course Types Section 
+    <section class="course-types">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">รูปแบบการสอน</h2>
+            </div>
+            <div class="types-grid">
+                <div class="type-card">
+                    <div class="type-icon">📚</div>
+                    <h3>วิทยาการคำนวณ</h3>
+                    <p>เรียนรู้การเขียนโปรแกรม อัลกอริทึม และการคิดเชิงคำนวณ</p>
+                    <ul class="type-list">
+                        <li>การสอนในเวลาเรียน (In-Class)</li>
+                        <li>การสอนพิเศษหลังเลิกเรียน (After-School)</li>
+                    </ul>
+                </div>
+                <div class="type-card">
+                    <div class="type-icon">🔬</div>
+                    <h3>สะเต็ม (STEM)</h3>
+                    <p>บูรณาการวิทยาศาสตร์ เทคโนโลยี วิศวกรรม และคณิตศาสตร์</p>
+                    <ul class="type-list">
+                        <li>การสอนในเวลาเรียน (In-Class)</li>
+                        <li>การสอนพิเศษหลังเลิกเรียน (After-School)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>-->
+    <section class="course-types">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">รูปแบบการสอน</h2>
+    </div>
+    <div class="types-grid">
+      
+      <!-- 🔹 วิทยาการคำนวณ -->
+      <div class="type-card" id="computing">
+        <div class="type-icon">
+            <img src="assets/images/Code.png" alt="วิทยาการคำนวณ">
+        </div>
+        <h3>วิทยาการคำนวณ</h3>
+        <p>เรียนรู้การเขียนโปรแกรม อัลกอริทึม และการคิดเชิงคำนวณ</p>
+        <ul class="type-list">
+          <li>การสอนในเวลาเรียน (In-Class)</li>
+          <li>การสอนพิเศษหลังเลิกเรียน (After-School)</li>
+        </ul>
+      </div>
+
+      <!-- 🔹 สะเต็ม (STEM) -->
+      <div class="type-card" id="stem">
+        <div class="type-icon">
+            <img src="assets/images/Stem.png" alt="สะเต็มศึกษา (STEM)">
+        </div>
+        <h3>สะเต็ม (STEM)</h3>
+        <p>บูรณาการวิทยาศาสตร์ เทคโนโลยี วิศวกรรม และคณิตศาสตร์</p>
+        <ul class="type-list">
+          <li>การสอนในเวลาเรียน (In-Class)</li>
+          <li>การสอนพิเศษหลังเลิกเรียน (After-School)</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+    <!-- Courses by Level Section 
+    <section class="courses-by-level">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">หลักสูตรแบ่งตามระดับชั้น</h2>
+                <p class="section-subtitle">เลือกหลักสูตรที่เหมาะกับช่วงวัยของลูกน้อย</p>
+            </div>
+
+            อนุบาล 
+            <div class="level-section">
+                <div class="level-header">
+                    <div class="level-badge kindergarten">อนุบาล</div>
+                    <h3>หลักสูตรสำหรับเด็กอนุบาล</h3>
+                </div>
+                <div class="courses-grid">
+                    <div class="course-card">
+                        <div class="course-icon">🎨</div>
+                        <h4>เกมการคิดเชิงตรรกะ</h4>
+                        <p class="course-desc">ฝึกทักษะการคิด ลำดับขั้นตอน และการแก้ปัญหา</p>
+                        <div class="course-details">
+                            <div class="detail-item">
+                                <span class="detail-label">เครื่องมือ:</span>
+                                <span>Bee-Bot, mTiny</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">ทักษะ:</span>
+                                <span>การคิดเชิงตรรกะ, ลำดับขั้นตอน</span>
+                            </div>
+                        </div>
+                        <div class="course-tags">
+                            <span class="tag">In-Class</span>
+                            <span class="tag">After-School</span>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-icon">🤖</div>
+                        <h4>Coding & Robotics Fun</h4>
+                        <p class="course-desc">เรียนรู้ผ่านการเล่นกับหุ่นยนต์และเกมโค้ดดิ้ง</p>
+                        <div class="course-details">
+                            <div class="detail-item">
+                                <span class="detail-label">เครื่องมือ:</span>
+                                <span>หุ่นยนต์เล่านิทาน</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">ทักษะ:</span>
+                                <span>การสื่อสาร, จินตนาการ</span>
+                            </div>
+                        </div>
+                        <div class="course-tags">
+                            <span class="tag">After-School</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+             ประถม 1-3 
+            <div class="level-section">
+                <div class="level-header">
+                    <div class="level-badge primary-lower">ประถม 1-3</div>
+                    <h3>หลักสูตรสำหรับประถมต้น</h3>
+                </div>
+                <div class="courses-grid">
+                    <div class="course-card">
+                        <div class="course-icon">🎮</div>
+                        <h4>อัลกอริทึมและ Scratch</h4>
+                        <p class="course-desc">เรียนรู้พื้นฐานการเขียนโปรแกรมด้วย Scratch</p>
+                        <div class="course-details">
+                            <div class="detail-item">
+                                <span class="detail-label">เครื่องมือ:</span>
+                                <span>Scratch, Code.org, mBlock5</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">ทักษะ:</span>
+                                <span>อัลกอริทึม, การออกแบบชิ้นงาน</span>
+                            </div>
+                        </div>
+                        <div class="course-tags">
+                            <span class="tag">In-Class</span>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-icon">🤖</div>
+                        <h4>Robotics Workshop</h4>
+                        <p class="course-desc">สร้างและควบคุมหุ่นยนต์ด้วย LEGO และ Codey Rocky</p>
+                        <div class="course-details">
+                            <div class="detail-item">
+                                <span class="detail-label">เครื่องมือ:</span>
+                                <span>LEGO Wedo, Codey Rocky</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">ทักษะ:</span>
+                                <span>การสร้างและควบคุมหุ่นยนต์</span>
+                            </div>
+                        </div>
+                        <div class="course-tags">
+                            <span class="tag">After-School</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+             ประถม 4-6 
+            <div class="level-section">
+                <div class="level-header">
+                    <div class="level-badge primary-upper">ประถม 4-6</div>
+                    <h3>หลักสูตรสำหรับประถมปลาย</h3>
+                </div>
+                <div class="courses-grid">
+                    <div class="course-card">
+                        <div class="course-icon">💻</div>
+                        <h4>Scratch & mBlock5 ขั้นสูง</h4>
+                        <p class="course-desc">เรียนรู้ Loop, Condition และการสร้างโปรเจกต์</p>
+                        <div class="course-details">
+                            <div class="detail-item">
+                                <span class="detail-label">เครื่องมือ:</span>
+                                <span>Scratch, mBlock5</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">ทักษะ:</span>
+                                <span>Loop, Condition, โครงงาน</span>
+                            </div>
+                        </div>
+                        <div class="course-tags">
+                            <span class="tag">In-Class</span>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-icon">🎨</div>
+                        <h4>mBot2 & 3D Design</h4>
+                        <p class="course-desc">โปรเจกต์หุ่นยนต์ mBot2, AI และการออกแบบ 3D</p>
+                        <div class="course-details">
+                            <div class="detail-item">
+                                <span class="detail-label">เครื่องมือ:</span>
+                                <span>mBot2, AI Tools, 3D Design</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">ทักษะ:</span>
+                                <span>Robotics, AI, การออกแบบ 3D</span>
+                            </div>
+                        </div>
+                        <div class="course-tags">
+                            <span class="tag">After-School</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            มัธยม 1-6 
+            <div class="level-section">
+                <div class="level-header">
+                    <div class="level-badge secondary">มัธยม 1-6</div>
+                    <h3>หลักสูตรสำหรับมัธยมศึกษา</h3>
+                </div>
+                <div class="courses-grid">
+                    <div class="course-card">
+                        <div class="course-icon">🐍</div>
+                        <h4>Python & IoT</h4>
+                        <p class="course-desc">เรียนรู้ Python, Arduino/ESP32 และการพัฒนาโครงงาน</p>
+                        <div class="course-details">
+                            <div class="detail-item">
+                                <span class="detail-label">เครื่องมือ:</span>
+                                <span>Python, Arduino, ESP32</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">ทักษะ:</span>
+                                <span>Programming, IoT, 3D Design</span>
+                            </div>
+                        </div>
+                        <div class="course-tags">
+                            <span class="tag">In-Class</span>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-icon">⚙️</div>
+                        <h4>AIoT & Robotics Bootcamp</h4>
+                        <p class="course-desc">โครงงาน 3D Printing, Smart Robot และการแข่งขัน</p>
+                        <div class="course-details">
+                            <div class="detail-item">
+                                <span class="detail-label">เครื่องมือ:</span>
+                                <span>CyberPi, MakeX, 3D Printer</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">ทักษะ:</span>
+                                <span>AIoT, Robotics, Competition</span>
+                            </div>
+                        </div>
+                        <div class="course-tags">
+                            <span class="tag">After-School</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- 🌐 วิทยาการคำนวณ -->
+<section class="courses-by-level" id="computing-section">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">หลักสูตร วิทยาการคำนวณ</h2>
+      <p class="section-subtitle">พัฒนาทักษะ Coding, AI และ Robotics</p>
+    </div>
+
+    <!-- อนุบาล -->
+    <div class="level-section">
+      <div class="level-header">
+        <div class="level-badge kindergarten">อนุบาล</div>
+        <h3>หลักสูตรวิทยาการคำนวณสำหรับอนุบาล</h3>
+      </div>
+      <!-- ... รายละเอียดหลักสูตรอนุบาล ... -->
+       <div class="courses-grid">
+                    <div class="course-card">
+                        <div class="course-icon">🎨</div>
+                        <h4>เกมการคิดเชิงตรรกะ</h4>
+                        <p class="course-desc">ฝึกทักษะการคิด ลำดับขั้นตอน และการแก้ปัญหา</p>
+                        <div class="course-details">
+                            <div class="detail-item">
+                                <span class="detail-label">เครื่องมือ:</span>
+                                <span>Bee-Bot, mTiny</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">ทักษะ:</span>
+                                <span>การคิดเชิงตรรกะ, ลำดับขั้นตอน</span>
+                            </div>
+                        </div>
+                        <div class="course-tags">
+                            <span class="tag">In-Class</span>
+                            <span class="tag">After-School</span>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-icon">🤖</div>
+                        <h4>Coding & Robotics Fun</h4>
+                        <p class="course-desc">เรียนรู้ผ่านการเล่นกับหุ่นยนต์และเกมโค้ดดิ้ง</p>
+                        <div class="course-details">
+                            <div class="detail-item">
+                                <span class="detail-label">เครื่องมือ:</span>
+                                <span>หุ่นยนต์เล่านิทาน</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">ทักษะ:</span>
+                                <span>การสื่อสาร, จินตนาการ</span>
+                            </div>
+                        </div>
+                        <div class="course-tags">
+                            <span class="tag">After-School</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+    <!-- ประถม 1-3 -->
+    <div class="level-section">
+      <div class="level-badge primary-lower">ประถม 1-3</div>
+      <h3>หลักสูตรวิทยาการคำนวณสำหรับประถมต้น</h3>
+      <!-- ... รายละเอียดหลักสูตร ... -->
+       <div class="courses-grid">
+                    <div class="course-card">
+                        <div class="course-icon">🎮</div>
+                        <h4>อัลกอริทึมและ Scratch</h4>
+                        <p class="course-desc">เรียนรู้พื้นฐานการเขียนโปรแกรมด้วย Scratch</p>
+                        <div class="course-details">
+                            <div class="detail-item">
+                                <span class="detail-label">เครื่องมือ:</span>
+                                <span>Scratch, Code.org, mBlock5</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">ทักษะ:</span>
+                                <span>อัลกอริทึม, การออกแบบชิ้นงาน</span>
+                            </div>
+                        </div>
+                        <div class="course-tags">
+                            <span class="tag">In-Class</span>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-icon">🤖</div>
+                        <h4>Robotics Workshop</h4>
+                        <p class="course-desc">สร้างและควบคุมหุ่นยนต์ด้วย LEGO และ Codey Rocky</p>
+                        <div class="course-details">
+                            <div class="detail-item">
+                                <span class="detail-label">เครื่องมือ:</span>
+                                <span>LEGO Wedo, Codey Rocky</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">ทักษะ:</span>
+                                <span>การสร้างและควบคุมหุ่นยนต์</span>
+                            </div>
+                        </div>
+                        <div class="course-tags">
+                            <span class="tag">After-School</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+    <!-- ประถม 4-6 -->
+    <div class="level-section">
+      <div class="level-badge primary-upper">ประถม 4-6</div>
+      <h3>หลักสูตรวิทยาการคำนวณสำหรับประถมปลาย</h3>
+      <!-- ... -->
+       <div class="courses-grid">
+                    <div class="course-card">
+                        <div class="course-icon">💻</div>
+                        <h4>Scratch & mBlock5 ขั้นสูง</h4>
+                        <p class="course-desc">เรียนรู้ Loop, Condition และการสร้างโปรเจกต์</p>
+                        <div class="course-details">
+                            <div class="detail-item">
+                                <span class="detail-label">เครื่องมือ:</span>
+                                <span>Scratch, mBlock5</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">ทักษะ:</span>
+                                <span>Loop, Condition, โครงงาน</span>
+                            </div>
+                        </div>
+                        <div class="course-tags">
+                            <span class="tag">In-Class</span>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-icon">🎨</div>
+                        <h4>mBot2 & 3D Design</h4>
+                        <p class="course-desc">โปรเจกต์หุ่นยนต์ mBot2, AI และการออกแบบ 3D</p>
+                        <div class="course-details">
+                            <div class="detail-item">
+                                <span class="detail-label">เครื่องมือ:</span>
+                                <span>mBot2, AI Tools, 3D Design</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">ทักษะ:</span>
+                                <span>Robotics, AI, การออกแบบ 3D</span>
+                            </div>
+                        </div>
+                        <div class="course-tags">
+                            <span class="tag">After-School</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+    <!-- มัธยม -->
+    <div class="level-section">
+      <div class="level-badge secondary">มัธยม 1-6</div>
+      <h3>หลักสูตรวิทยาการคำนวณสำหรับมัธยม</h3>
+      <!-- ... -->
+       <div class="courses-grid">
+                    <div class="course-card">
+                        <div class="course-icon">🐍</div>
+                        <h4>Python & IoT</h4>
+                        <p class="course-desc">เรียนรู้ Python, Arduino/ESP32 และการพัฒนาโครงงาน</p>
+                        <div class="course-details">
+                            <div class="detail-item">
+                                <span class="detail-label">เครื่องมือ:</span>
+                                <span>Python, Arduino, ESP32</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">ทักษะ:</span>
+                                <span>Programming, IoT, 3D Design</span>
+                            </div>
+                        </div>
+                        <div class="course-tags">
+                            <span class="tag">In-Class</span>
+                        </div>
+                    </div>
+                    <div class="course-card">
+                        <div class="course-icon">⚙️</div>
+                        <h4>AIoT & Robotics Bootcamp</h4>
+                        <p class="course-desc">โครงงาน 3D Printing, Smart Robot และการแข่งขัน</p>
+                        <div class="course-details">
+                            <div class="detail-item">
+                                <span class="detail-label">เครื่องมือ:</span>
+                                <span>CyberPi, MakeX, 3D Printer</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">ทักษะ:</span>
+                                <span>AIoT, Robotics, Competition</span>
+                            </div>
+                        </div>
+                        <div class="course-tags">
+                            <span class="tag">After-School</span>
+                        </div>
+</section>
+
+<!-- 🌐 สะเต็ม (STEM) — จัดรูปแบบเหมือนวิทยาการคำนวณ (พร้อมเนื้อหาเต็มรูปแบบ) -->
+<section class="courses-by-level" id="stem-section">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">หลักสูตร สะเต็มศึกษา (STEM)</h2>
+      <p class="section-subtitle">บูรณาการ วิทยาศาสตร์ คณิตศาสตร์ เทคโนโลยี และวิศวกรรม ผ่านการลงมือทำเป็นโครงงาน</p>
+    </div>
+
+    <!-- อนุบาล -->
+    <div class="level-section">
+      <div class="level-header">
+        <div class="level-badge kindergarten">อนุบาล</div>
+        <h3>หลักสูตร STEM สำหรับอนุบาล</h3>
+      </div>
+
+      <div class="courses-grid">
+        <div class="course-card">
+          <div class="course-icon">🧩</div>
+          <h4>สำรวจวิทย์ด้วยการเล่น</h4>
+          <p class="course-desc">กิจกรรมทดลองง่าย ๆ เน้นการสังเกต ตั้งคำถาม และทดลองแบบสนุกเพื่อพัฒนาความอยากรู้</p>
+          <div class="course-details">
+            <div class="detail-item">
+              <span class="detail-label">กิจกรรมตัวอย่าง:</span>
+              <span>จรวดน้ำ, สมดุลของสะพานไม้, ของเล่นกลไก</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">ทักษะ:</span>
+              <span>สังเกต, ตั้งคำถาม, ทดลอง, การสื่อสาร</span>
+            </div>
+          </div>
+          <div class="course-tags">
+            <span class="tag">Hands-on</span>
+            <span class="tag">In-Class</span>
+          </div>
+        </div>
+
+        <div class="course-card">
+          <div class="course-icon">🔬</div>
+          <h4>Mini Makers: ประดิษฐ์ของเล่น</h4>
+          <p class="course-desc">สร้างของเล่นจากวัสดุง่าย ๆ ฝึกการใช้เครื่องมือง่ายและกระบวนการคิดเชิงออกแบบ</p>
+          <div class="course-details">
+            <div class="detail-item">
+              <span class="detail-label">อุปกรณ์:</span>
+              <span>วัสดุรีไซเคิล, กรรไกร ปืนกาวอ่อน, เทป</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">ทักษะ:</span>
+              <span>ออกแบบ, จินตนาการ, การร่วมมือ</span>
+            </div>
+          </div>
+          <div class="course-tags">
+            <span class="tag">Project</span>
+            <span class="tag">After-School</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ประถม 1-3 -->
+    <div class="level-section">
+      <div class="level-header">
+        <div class="level-badge primary-lower">ประถม 1-3</div>
+        <h3>หลักสูตร STEM สำหรับประถมต้น</h3>
+      </div>
+
+      <div class="courses-grid">
+        <div class="course-card">
+          <div class="course-icon">🛠️</div>
+          <h4>Engineering Explorers</h4>
+          <p class="course-desc">นำกระบวนการออกแบบวิศวกรรมมาสร้างต้นแบบของเล่นและโครงสร้างขนาดเล็ก</p>
+          <div class="course-details">
+            <div class="detail-item">
+              <span class="detail-label">เครื่องมือ:</span>
+              <span>ชุดกลไกพื้นฐาน, ไม้, กาว, สายรัด</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">ทักษะ:</span>
+              <span>ออกแบบ, ทดลอง, วิเคราะห์ความคงทน</span>
+            </div>
+          </div>
+          <div class="course-tags">
+            <span class="tag">In-Class</span>
+            <span class="tag">Collaborative</span>
+          </div>
+        </div>
+
+        <div class="course-card">
+          <div class="course-icon">🌱</div>
+          <h4>Science in Action</h4>
+          <p class="course-desc">กิจกรรมทดลองวิทยาศาสตร์เบื้องต้น ผสานการวัดและบันทึกข้อมูลอย่างง่าย</p>
+          <div class="course-details">
+            <div class="detail-item">
+              <span class="detail-label">อุปกรณ์:</span>
+              <span>เซนเซอร์ง่าย (อุณหภูมิ/แสง), สมุดบันทึกการทดลอง</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">ทักษะ:</span>
+              <span>สังเกต, วัดค่า, สรุปผล</span>
+            </div>
+          </div>
+          <div class="course-tags">
+            <span class="tag">Inquiry</span>
+            <span class="tag">In-Class</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ประถม 4-6 -->
+    <div class="level-section">
+      <div class="level-header">
+        <div class="level-badge primary-upper">ประถม 4-6</div>
+        <h3>หลักสูตร STEM สำหรับประถมปลาย</h3>
+      </div>
+
+      <div class="courses-grid">
+        <div class="course-card">
+          <div class="course-icon">🔧</div>
+          <h4>Design & Build (โปรเจกต์หุ่นยนต์เบื้องต้น)</h4>
+          <p class="course-desc">ออกแบบและสร้างหุ่นยนต์/ยานพาหนะแบบพื้นฐาน ใช้บอร์ดควบคุมง่ายและเซนเซอร์</p>
+          <div class="course-details">
+            <div class="detail-item">
+              <span class="detail-label">เครื่องมือ:</span>
+              <span>LEGO/Kit หุ่นยนต์, Micro:bit, มอเตอร์, เซนเซอร์</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">ทักษะ:</span>
+              <span>ออกแบบวงจร, การเขียนโปรแกรมบล็อก, การปรับจูน</span>
+            </div>
+          </div>
+          <div class="course-tags">
+            <span class="tag">Project</span>
+            <span class="tag">Competition Prep</span>
+          </div>
+        </div>
+
+        <div class="course-card">
+          <div class="course-icon">📐</div>
+          <h4>Data & Modelling (วัด-วิเคราะห์)</h4>
+          <p class="course-desc">เก็บข้อมูลจากการทดลอง/เซนเซอร์ วิเคราะห์และนำเสนอด้วยกราฟพื้นฐาน</p>
+          <div class="course-details">
+            <div class="detail-item">
+              <span class="detail-label">อุปกรณ์:</span>
+              <span>เซนเซอร์, สมุดบันทึก, โปรแกรมกราฟง่าย (Spreadsheet)</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">ทักษะ:</span>
+              <span>การวัด, การวิเคราะห์ข้อมูล, การสื่อสารผลลัพธ์</span>
+            </div>
+          </div>
+          <div class="course-tags">
+            <span class="tag">In-Class</span>
+            <span class="tag">STEM Skills</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- มัธยม 1-6 -->
+    <div class="level-section">
+      <div class="level-header">
+        <div class="level-badge secondary">มัธยม 1-6</div>
+        <h3>หลักสูตร STEM สำหรับมัธยม</h3>
+      </div>
+
+      <div class="courses-grid">
+        <div class="course-card">
+          <div class="course-icon">🛰️</div>
+          <h4>IoT & Embedded Systems</h4>
+          <p class="course-desc">เรียนรู้การใช้ไมโครคอนโทรลเลอร์ (Arduino / ESP32) เซนเซอร์ และการส่งข้อมูลเพื่อแก้ปัญหาจริง</p>
+          <div class="course-details">
+            <div class="detail-item">
+              <span class="detail-label">เครื่องมือ:</span>
+              <span>Arduino/ESP32, เซนเซอร์, Wi-Fi/BT modules</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">ทักษะ:</span>
+              <span>โปรแกรมมิ่ง, การสื่อสารข้อมูล, การออกแบบระบบ</span>
+            </div>
+          </div>
+          <div class="course-tags">
+            <span class="tag">Project-Based</span>
+            <span class="tag">Advanced</span>
+          </div>
+        </div>
+
+        <div class="course-card">
+          <div class="course-icon">🖨️</div>
+          <h4>Advanced Making: 3D Design & Fabrication</h4>
+          <p class="course-desc">ออกแบบ 3D CAD พิมพ์ผลงานจริง และประยุกต์กับงานวิศวกรรมหรือหุ่นยนต์</p>
+          <div class="course-details">
+            <div class="detail-item">
+              <span class="detail-label">อุปกรณ์:</span>
+              <span>โปรแกรม CAD (Tinkercad/FreeCAD), 3D Printer, เครื่องมือเวิร์กช็อป</span>
+            </div>
+            <div class="detail-item">
+              <span class="detail-label">ทักษะ:</span>
+              <span>ออกแบบเชิงวิศวกรรม, ตัดต่อชิ้นส่วน, การทดสอบความคงทน</span>
+            </div>
+          </div>
+          <div class="course-tags">
+            <span class="tag">In-Depth</span>
+            <span class="tag">Portfolio</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Books Section -->
+<section class="books-section">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">หนังสือ</h2>
+      <p class="section-subtitle">หนังสือแนะนำสำหรับการเรียนการสอนเทคโนโลยี (วิทยาการคำนวณ)</p>
+    </div>
+
+    <div class="books-grid">
+      <!-- book 1 -->
+      <div class="book-card">
+        <div class="book-thumb">
+          <img src="assets/images/book1.png" alt="เทคโนโลยี (วิทยาการคำนวณ)">
+        </div>
+        <h4 class="book-title">เทคโนโลยี (วิทยาการคำนวณ)</h4>
+        <p class="book-desc">สำหรับนักเรียนในระดับประถมศึกษาปีที่ 1 เป็นส่วนหนึ่งของการพัฒนาทักษะดิจิทัลที่สำคัญในยุคปัจจุบัน และสนับสนุนการศึกษา STEM ซึ่งเป็นพื้นฐานสำหรับการเรียนรู้ในด้านการคำนวณและการประยุกต์ใช้ในชีวิตประจำวัน โดยเฉพาะในโรงเรียนคอมพิวเตอร์ที่มุ่งเน้นการพัฒนาทักษะเหล่านี้</p>
+      </div>
+
+      <!-- book 2 -->
+      <div class="book-card">
+        <div class="book-thumb">
+          <img src="assets/images/book2.png" alt="เทคโนโลยี (วิทยาการคำนวณ)">
+        </div>
+        <h4 class="book-title">เทคโนโลยี (วิทยาการคำนวณ)</h4>
+        <p class="book-desc">สำหรับนักเรียนประถมศึกษาปีที่ 2 เป็นส่วนสำคัญในการพัฒนาทักษะดิจิทัลและการศึกษา STEM ซึ่งช่วยเตรียมความพร้อมให้กับเด็กๆ ในการเข้าสู่โลกของการเรียนรู้ในโรงเรียนด้านคอมพิวเตอร์</p>
+      </div>
+
+      <!-- book 3 -->
+      <div class="book-card">
+        <div class="book-thumb">
+          <img src="assets/images/book3.png" alt="เทคโนโลยี (วิทยาการคำนวณ)">
+        </div>
+        <h4 class="book-title">เทคโนโลยี (วิทยาการคำนวณ)</h4>
+        <p class="book-desc">สำหรับนักเรียนประถมศึกษาปีที่ 3 เป็นส่วนหนึ่งของการพัฒนาทักษะดิจิทัล ซึ่งมีความสำคัญในยุคปัจจุบัน นอกจากนี้ การเรียนการสอนในโรงเรียนคอมพิวเตอร์ ยังช่วยส่งเสริมการศึกษา STEM เพื่อเตรียมความพร้อมให้กับนักเรียนในอนาคต</p>
+      </div>
+
+      <!-- book 4 -->
+      <div class="book-card">
+        <div class="book-thumb">
+          <img src="assets/images/book4.png" alt="เทคโนโลยี (วิทยาการคำนวณ)">
+        </div>
+        <h4 class="book-title">เทคโนโลยี (วิทยาการคำนวณ)</h4>
+        <p class="book-desc">สำหรับนักเรียนในระดับประถมศึกษาปีที่ 4 เป็นส่วนสำคัญของการพัฒนาทักษะดิจิทัลและการศึกษา STEM ซึ่งช่วยเตรียมความพร้อมให้เด็กนักเรียนสำหรับการเรียนรู้ในยุคดิจิทัลและเสริมสร้างความเข้าใจในวิทยาการคอมพิวเตอร์ที่จำเป็นในโรงเรียนคอมพิวเตอร์ในอนาคต.</p>
+      </div>
+
+      <!-- book 5 -->
+      <div class="book-card">
+        <div class="book-thumb">
+          <img src="assets/images/book5.png" alt="เทคโนโลยี (วิทยาการคำนวณ)">
+        </div>
+        <h4 class="book-title">เทคโนโลยี (วิทยาการคำนวณ)</h4>
+        <p class="book-desc">สำหรับนักเรียนประถมศึกษาปีที่ 5 เป็นส่วนหนึ่งของการพัฒนา ทักษะดิจิทัล ที่สำคัญในยุคนี้ ซึ่งสนับสนุนการศึกษาในด้าน STEM education และเตรียมความพร้อมให้นักเรียนก้าวสู่อนาคตที่มีคอมพิวเตอร์เป็นส่วนสำคัญ</p>
+      </div>
+
+      <!-- book 6 -->
+      <div class="book-card">
+        <div class="book-thumb">
+          <img src="assets/images/book6.png" alt="เทคโนโลยี (วิทยาการคำนวณ)">
+        </div>
+        <h4 class="book-title">เทคโนโลยี (วิทยาการคำนวณ)</h4>
+        <p class="book-desc">สำหรับนักเรียนประถมศึกษาปีที่ 6 เป็นส่วนสำคัญในการพัฒนาทักษะดิจิทัลและสนับสนุนการศึกษา STEM ซึ่งช่วยเตรียมความพร้อมให้กับเด็กนักเรียนในโลกที่เต็มไปด้วยเทคโนโลยี</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+    <!-- Course Features -->
+    <section class="course-features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="cta-content">จุดเด่นหลักสูตร</h2>
+            </div>
+            <div class="features-list">
+                <div class="feature-item">
+                    <div class="feature-number">✓</div>
+                    <p>ครอบคลุมช่วงชั้นตั้งแต่อนุบาล – มัธยมปลาย</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">✓</div>
+                    <p>สอนใน 2 รูปแบบ (เวลาเรียนปกติ และเสริมทักษะหลังเลิกเรียน)</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">✓</div>
+                    <p>คู่มือครู + ใบงานนักเรียน + สื่อดิจิทัล + อุปกรณ์หุ่นยนต์และ AI</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">✓</div>
+                    <p>รองรับการแข่งขัน Coding & Robotics โครงงานนวัตกรรมและหุ่นยนต์</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-number">✓</div>
+                    <p>เชื่อมโยงกับหลักสูตรแกนกลางฯ 2560 - 2566</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>สนใจหลักสูตรของเรา?</h2>
+                <p>ติดต่อเราเพื่อขอข้อมูลเพิ่มเติมและปรึกษาหลักสูตรที่เหมาะกับโรงเรียนของคุณ</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary btn-large">ติดต่อเรา</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Edukids Planet</h3>
+                    <p>โรงเรียนคอมพิวเตอร์อัจฉริยะภาพ กรุงเทพ</p>
+                    <p class="footer-slogan">"ก้าวล้ำการเรียนรู้ สู่อนาคตดิจิทัล"</p>
+                </div>
+                <div class="footer-section">
+                    <h3>เมนู</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">หน้าหลัก</a></li>
+                        <li><a href="about.html">เกี่ยวกับ</a></li>
+                        <li><a href="courses.html">หลักสูตร</a></li>
+                        <li><a href="projects.html">โครงการ</a></li>
+                        <li><a href="news.html">บทความ</a></li>
+                        <li><a href="contact.html">ติดต่อเรา</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>ติดต่อ</h3>
+                    <ul class="footer-links">
+                        <li>โทร: 02 331 2729</li>
+                        <li>อีเมล: smartictschool.net@gmail.com</li>
+                        <li>สุขุมวิท 77, สวนหลวง, กรุงเทพฯ</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Edukids Planet. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+

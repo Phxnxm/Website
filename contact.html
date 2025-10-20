@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>หน้าหลัก - Edukids Planet</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- ✅ โค้ดที่ถูกต้อง -->
+<nav class="navbar">
+  <div class="container">
+    <div class="nav-wrapper">
+      <a href="index.html" class="logo">
+        <img src="jpg/logo.png" alt="Logo Edukids" class="logo-img">
+        <!-- ถ้าต้องการเพิ่มข้อความใต้โลโก้ -->
+        <!-- <span class="logo-text">Edukids Planet</span> -->
+      </a>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html">หน้าหลัก</a></li>
+                    <li class="dropdown">
+                        <a href="courses.html" class="dropdown-toggle">หลักสูตร ▾</a>
+                        <ul class="dropdown-menu">
+                        <li><a href="courses.html#computing-section">วิทยาการคำนวณ</a></li>
+                        <li><a href="courses.html#stem-section">สะเต็ม (STEM)</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="projects.html">โครงการ</a></li>
+                    <li><a href="news.html">บทความ</a></li>
+                    <li><a href="about.html">เกี่ยวกับ</a></li>                    
+                    <li><a href="contact.html" class="active">ติดต่อเรา</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>ติดต่อเรา</h1>
+            <p>ยินดีให้บริการและตอบคำถามทุกข้อสงสัย</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h2>ข้อมูลการติดต่อ</h2>
+                    <p class="contact-intro">
+                        ติดต่อเราได้ทุกช่องทาง เรายินดีให้คำปรึกษาและตอบคำถามเกี่ยวกับหลักสูตร 
+                        โครงการ และการลงทะเบียนเรียน
+                    </p>
+
+                    <div class="info-items">
+                        <div class="info-item">
+                            <div class="info-icon">📍</div>
+                            <div class="info-details">
+                                <h3>ที่อยู่</h3>
+                                <p>1380,1382 ถนนสุขุมวิท 77<br>
+                                แขวงสวนหลวง เขตสวนหลวง<br>
+                                กรุงเทพมหานคร 10250</p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">📞</div>
+                            <div class="info-details">
+                                <h3>โทรศัพท์</h3>
+                                <p><a href="tel:023312729">02 331 2729</a></p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">📧</div>
+                            <div class="info-details">
+                                <h3>อีเมล</h3>
+                                <p><a href="mailto:smartictschool.net@gmail.com">smartictschool.net@gmail.com</a></p>
+                            </div>
+                        </div>
+
+                        <div class="info-item">
+                            <div class="info-icon">⏰</div>
+                            <div class="info-details">
+                                <h3>เวลาทำการ</h3>
+                                <p>จันทร์ - ศุกร์ : 08:00 - 17:00 น.</p>
+                                <p>เสาร์ - อาทิตย์ : <span style="color: red; font-weight: 600;">Closed</span></p>
+                            </div>
+                        </div>
+                    </div>
+
+                     <div class="social-links">
+                        <h3>ติดตามเราได้ที่</h3>
+                        <div class="social-buttons">
+                        <a href="https://www.facebook.com/profile.php?id=61579384240637" target="_blank" class="social-btn facebook">
+                            <img src="assets/images/icons8-facebook-logo-48.png" alt="Facebook" class="social-icon-img">
+                        </a>
+
+                        <a href="https://www.instagram.com/smartictschool/" target="_blank" class="social-btn instagram">
+                            <img src="assets/images/icons8-instagram-logo-48.png" alt="Instagram" class="social-icon-img">
+                        </a>
+                        </div>
+                    </div>
+                </div>
+                
+                   <!-- <div class="social-links">
+                        <h3>ติดตามเราได้ที่</h3>
+                        <div class="social-buttons">
+                             Facebook 
+                            <a href="https://www.facebook.com/profile.php?id=61579384240637" 
+                            target="_blank" 
+                            class="social-btn social-icon-only facebook"
+                            aria-label="Facebook">
+                            <img src="assets/images/facebook.png" alt="Facebook" class="social-icon-img">
+                            </a>
+
+                             Instagram 
+                            <a href="https://www.instagram.com/smartictschool/"
+                            target="_blank"
+                            class="social-btn social-icon-only instagram"
+                            aria-label="Instagram">
+                            <img src="assets/images/instagram.png" alt="Instagram" class="social-icon-img">
+                            </a>
+                        </div>
+                        </div>-->
+
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <h2>ส่งข้อความถึงเรา</h2>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">ชื่อ-นามสกุล *</label>
+                            <input type="text" id="name" name="name" required placeholder="กรุณากรอกชื่อ-นามสกุล">
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">อีเมล *</label>
+                                <input type="email" id="email" name="email" required placeholder="example@email.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">เบอร์โทรศัพท์ *</label>
+                                <input type="tel" id="phone" name="phone" required placeholder="0XX-XXX-XXXX">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">หัวข้อ *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">เลือกหัวข้อ</option>
+                                <option value="course">สอบถามหลักสูตร</option>
+                                <option value="project">สอบถามโครงการ</option>
+                                <option value="registration">ลงทะเบียนเรียน</option>
+                                <option value="partnership">ความร่วมมือ</option>
+                                <option value="other">อื่นๆ</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">ข้อความ *</label>
+                            <textarea id="message" name="message" rows="6" required placeholder="กรุณากรอกข้อความของคุณ..."></textarea>
+                        </div>
+
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary btn-large">ส่งข้อความ</a>
+                </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section 
+    <section class="map-section">
+        <div class="container">
+            <h2>แผนที่</h2>
+            <div class="map-wrapper">
+                <div class="map-placeholder">
+                    <div class="map-icon">🗺️</div>
+                    <p>แผนที่ตำแหน่งที่ตั้ง</p>
+                    <p class="map-address">1380,1382 ถนนสุขุมวิท 77 แขวงสวนหลวง เขตสวนหลวง กรุงเทพฯ 10250</p>
+                    <a href="https://maps.google.com/?q=1380+ถนนสุขุมวิท+77+แขวงสวนหลวง+เขตสวนหลวง+กรุงเทพมหานคร" 
+                       target="_blank" 
+                       class="btn btn-secondary">
+                        เปิดใน Google Maps
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+<!-- 🌍 แผนที่ Google -->
+<section class="map-section">
+  <div class="container">
+    <h2>แผนที่ตั้ง</h2>
+    <div class="map-wrapper">
+      <iframe
+        title="Edukids Planet Location"
+        src="https://www.google.com/maps?q=1380+Sukhumvit+77,+Suan+Luang,+Bangkok&output=embed"
+        allowfullscreen
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+<br
+<!-- 📍 ปุ่มเปิด Google Maps แยกออกมา -->
+
+  <div class="container">
+    <div class="open-map-content">
+      <h3>ดูตำแหน่งบนแผนที่ Google</h3>
+      <p>เปิดดูเส้นทางไปยัง Edukids Planet บนแผนที่จริงได้ทันที</p>
+      <a href="https://maps.google.com/?q=1380+Sukhumvit+77,+Suan+Luang,+Bangkok"
+         target="_blank"
+         class="btn btn-primary btn-large">
+        เปิดใน Google Maps
+      </a>
+    </div>
+  </div>
+</section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">คำถามที่พบบ่อย</h2>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>หลักสูตรเหมาะสำหรับเด็กอายุเท่าไหร่?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>หลักสูตรของเรามีให้เลือกตั้งแต่ระดับอนุบาล (3-5 ปี) จนถึงมัธยมปลาย (15-18 ปี) 
+                        แต่ละหลักสูตรออกแบบมาให้เหมาะสมกับช่วงวัยและระดับความสามารถของเด็ก</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>ต้องมีพื้นฐานการเขียนโปรแกรมก่อนหรือไม่?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>ไม่จำเป็นต้องมีพื้นฐานมาก่อน เรามีหลักสูตรสำหรับผู้เริ่มต้นที่สอนตั้งแต่พื้นฐาน 
+                        และมีหลักสูตรขั้นสูงสำหรับผู้ที่มีพื้นฐานอยู่แล้ว</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>มีการเรียนออนไลน์หรือไม่?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>เรามีทั้งการเรียนแบบ On-site และ Online ขึ้นอยู่กับหลักสูตรและความต้องการของผู้เรียน 
+                        สามารถสอบถามรายละเอียดเพิ่มเติมได้ที่เจ้าหน้าที่</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>ค่าเรียนเท่าไหร่?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>ค่าเรียนขึ้นอยู่กับหลักสูตรและระยะเวลาการเรียน กรุณาติดต่อเจ้าหน้าที่เพื่อขอใบเสนอราคา 
+                        และรับข้อมูลโปรโมชั่นพิเศษ</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>มีการรับรองหลักสูตรหรือไม่?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>หลักสูตรของเราสอดคล้องกับมาตรฐานการศึกษาแกนกลาง และนักเรียนจะได้รับใบประกาศนียบัตร
+                        เมื่อจบหลักสูตร นอกจากนี้ยังมีโอกาสเข้าร่วมการแข่งขันระดับชาติและนานาชาติ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Edukids Planet</h3>
+                    <p>โรงเรียนคอมพิวเตอร์อัจฉริยะภาพ กรุงเทพ</p>
+                    <p class="footer-slogan">"ก้าวล้ำการเรียนรู้ สู่อนาคตดิจิทัล"</p>
+                </div>
+                <div class="footer-section">
+                    <h3>เมนู</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">หน้าหลัก</a></li>
+                        <li><a href="about.html">เกี่ยวกับ</a></li>
+                        <li><a href="courses.html">หลักสูตร</a></li>
+                        <li><a href="projects.html">โครงการ</a></li>
+                        <li><a href="news.html">บทความ</a></li>
+                        <li><a href="contact.html">ติดต่อเรา</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>ติดต่อ</h3>
+                    <ul class="footer-links">
+                        <li>โทร: 02 331 2729</li>
+                        <li>อีเมล: smartictschool.net@gmail.com</li>
+                        <li>สุขุมวิท 77, สวนหลวง, กรุงเทพฯ</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Edukids Planet. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
